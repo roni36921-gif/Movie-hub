@@ -6,38 +6,46 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090b12">
 
-<!-- SEO TITLE -->
-<title>NexaFlix - Official Movie Updates & Entertainment Website</title>
+<!-- PRIMARY SEO -->
+<title>NexaFlix - Official Movie & Entertainment Website</title>
 
-<!-- SEO DESCRIPTION -->
-<meta name="description" content="Welcome to NexaFlix by KR KHAN. Explore movie updates, entertainment information and visit the official NexaFlix website.">
-
-<!-- SEO KEYWORDS -->
-<meta name="keywords" content="NexaFlix, NexaFlix Official Website, NexaFlix by KR KHAN, Movie Updates, Latest Movie Information, Movies and Entertainment">
+<meta name="description" content="Welcome to NexaFlix by KR KHAN. Discover movie updates, latest movie information and entertainment. Visit the NexaFlix website today.">
 
 <meta name="author" content="KR KHAN">
 <meta name="robots" content="index, follow, max-image-preview:large">
 
-<!-- SOCIAL MEDIA SEO -->
-<meta property="og:type" content="website">
-<meta property="og:title" content="NexaFlix - Official Movie Website">
-<meta property="og:description" content="Discover more. Explore more. Enjoy more with NexaFlix.">
-<meta property="og:site_name" content="NexaFlix">
+<meta name="keywords" content="NexaFlix, NexaFlix Official Website, NexaFlix by KR KHAN, Movie Updates, Latest Movie Information, Movie Entertainment, Movies">
 
+<!-- CANONICAL URL -->
+<link rel="canonical" href="https://roni36921-gif.github.io/Movie-hub/">
+
+<!-- OPEN GRAPH SEO -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NexaFlix">
+<meta property="og:title" content="NexaFlix - Official Movie & Entertainment Website">
+<meta property="og:description" content="Discover more. Explore more. Enjoy more with NexaFlix by KR KHAN.">
+<meta property="og:url" content="https://roni36921-gif.github.io/Movie-hub/">
+<meta property="og:locale" content="en_US">
+
+<!-- TWITTER SEO -->
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="NexaFlix Official Website">
-<meta name="twitter:description" content="Your Movie Destination - NexaFlix">
+<meta name="twitter:description" content="Your Movie Destination - NexaFlix by KR KHAN">
+
+<!-- APPLICATION NAME -->
+<meta name="application-name" content="NexaFlix">
 
 <!-- FAVICON -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23e50914'/%3E%3Cpath d='M38 25 L73 50 L38 75 Z' fill='white'/%3E%3C/svg%3E">
 
-<!-- STRUCTURED DATA: GOOGLE -->
+<!-- GOOGLE STRUCTURED DATA -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "NexaFlix",
   "alternateName": "NexaFlix by KR KHAN",
+  "url": "https://roni36921-gif.github.io/Movie-hub/",
   "description": "NexaFlix is a movie and entertainment website.",
   "inLanguage": "en"
 }
@@ -231,13 +239,13 @@ footer {
        ▶ VISIT WEBSITE
     </a>
 
-    <button class="btn secondary" id="shareBtn">
+    <button class="btn secondary" id="shareBtn" type="button">
       ↗ SHARE WEBSITE
     </button>
 
   </div>
 
-  <div class="note" id="shareStatus">
+  <div class="note" id="shareStatus" aria-live="polite">
     One tap to visit. Share NexaFlix with friends.
   </div>
 
@@ -245,8 +253,8 @@ footer {
     <h2>About NexaFlix</h2>
     <p>
       NexaFlix by KR KHAN is an online movie and
-      entertainment destination. Visit our official
-      website to explore movie updates and entertainment
+      entertainment destination. Visit our website
+      to explore movie updates and entertainment
       information.
     </p>
   </section>
@@ -268,7 +276,7 @@ document.getElementById("shareBtn").addEventListener("click", async () => {
   const data = {
     title: "NexaFlix",
     text: "Visit NexaFlix - Your Movie Destination",
-    url: window.location.href
+    url: "https://roni36921-gif.github.io/Movie-hub/"
   };
 
   const status = document.getElementById("shareStatus");
@@ -284,7 +292,7 @@ document.getElementById("shareBtn").addEventListener("click", async () => {
     }
   } else {
     try {
-      await navigator.clipboard.writeText(window.location.href);
+      await navigator.clipboard.writeText(data.url);
       status.textContent = "Website link copied successfully!";
     } catch (error) {
       status.textContent = "Copy the website URL from your browser.";
